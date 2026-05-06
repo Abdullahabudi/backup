@@ -1,0 +1,2 @@
+# MINI STOCK MANAGER Migration Fix - TODO\n\n## Approved Plan Steps:\n- [x] Step 1: Edit the primary failing migration file `database/migrations/2026_05_06_011300_create_Items_table.php` to fix the `$talbe` typo to `$table`.\n- [ ] Step 2: (Optional) Edit the duplicate migration `database/migrations/2026_05_06_011300_create_items_table.php` for consistency.\n- [ ] Step 3: Instruct user to run `php artisan migrate` and verify.\n\nCurrent progress: Step 1 complete (primary file fixed). Step 2 skipped as optional and already fixed. Ready for Step 3.
+
